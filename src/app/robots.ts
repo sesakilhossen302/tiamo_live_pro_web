@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/private/",
     },
-    sitemap: "https://tiamo-live-pro-website.vercel.app/sitemap.xml",
+    sitemap: "https://tiamo-live-pro-web.vercel.app/sitemap.xml",
   };
 }

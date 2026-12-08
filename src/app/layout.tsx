@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     "HD Broadcast",
   ],
   authors: [{ name: "Tiamo Live Pro Team" }],
-  metadataBase: new URL("https://tiamo-live-pro-website.vercel.app"),
+  metadataBase: new URL("https://tiamo-live-pro-web.vercel.app"),
   openGraph: {
     title: "Tiamo Live Pro - Go Live. Connect. Earn.",
     description:
       "Join 100K+ broadcasers on Tiamo Live Pro. Stream in 1080p, chat in real-time, send 3D gifts, and monetize your content.",
-    url: "https://tiamo-live-pro-website.vercel.app",
+    url: "https://tiamo-live-pro-web.vercel.app",
     siteName: "Tiamo Live Pro",
     images: [
       {

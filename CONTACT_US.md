@@ -45,7 +45,7 @@ If you represent a streaming agency, coin distribution network, or business part
 
 ## 5. Official Social Channels & Web Links
 
-- **Official Website:** `https://tiamo-live-pro-website.vercel.app`  
+- **Official Website:** `https://tiamo-live-pro-web.vercel.app`  
 - **Privacy Policy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md)
 - **Terms of Service:** [TERMS_AND_CONDITIONS.md](TERMS_AND_CONDITIONS.md)
 - **Data Deletion Instructions:** [ACCOUNT_DELETE.md](ACCOUNT_DELETE.md)
