@@ -66,10 +66,13 @@ We integrate trusted third-party SDKs and service providers to power core functi
   - *Purpose:* User login, real-time database sync, push notifications, and secure cloud storage.
   - *Privacy Policy:* [Google Privacy Policy](https://policies.google.com/privacy)
 
-- **ZEGO Cloud (ZEGO Express Engine & ZegoUIKit)**
+- **LiveKit (LiveKit Client SDK)**
   - *Services:* Real-time Audio/Video SDK, Live Streaming Infrastructure.
   - *Purpose:* Low-latency live video streaming, multi-mic audio room voice transmission.
-  - *Privacy Policy:* [ZEGO Cloud Privacy Policy](https://www.zegocloud.com/privacy-policy)
+  - *Privacy Policy:* [LiveKit Privacy Policy](https://livekit.io/legal/privacy-policy)
+- **DeepAR (DeepAR SDK)**
+  - *Purpose:* Camera face filters, beauty effects and AR stickers, processed on the device.
+  - *Privacy Policy:* [DeepAR Privacy Policy](https://www.deepar.ai/privacy)
 
 ---
 
@@ -78,7 +81,7 @@ We integrate trusted third-party SDKs and service providers to power core functi
 We do not sell your personal data. We may share your information under the following limited circumstances:
 
 - **Publicly Visible Data:** Your display name, profile avatar, user ID, user level, VIP status, and public live room activities (e.g., public comments, gift logs, ranking leaderboards) are visible to other users in the App.
-- **Third-Party Service Providers:** With vetted providers (such as Firebase and ZEGO Cloud) who assist in app delivery, cloud storage, and video processing under strict confidentiality terms.
+- **Third-Party Service Providers:** With vetted providers (such as Firebase, LiveKit and DeepAR) who assist in app delivery, cloud storage, and video processing under strict confidentiality terms.
 - **Legal Compliance:** If required by law, subpoena, court order, or government request, or to protect the safety, rights, or property of **Tiamo Live Pro**, our users, or the public.
 
 ---

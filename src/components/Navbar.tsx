@@ -39,7 +39,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#2C2513]/80 backdrop-blur-xl border-b border-[#D4AF37]/20 shadow-lg shadow-[#0f1126]/80 py-3"
+          ? "bg-[#2C2513]/80 backdrop-blur-xl border-b border-[#D4AF37]/20 shadow-lg shadow-[#0B0118]/80 py-3"
           : "bg-transparent py-5"
       }`}
     >
@@ -47,28 +47,26 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="relative w-12 h-12 rounded-full bg-gradient-to-tr from-[#FF007A] via-[#FFD700] to-[#FF007A] p-[2px] shadow-lg shadow-pink-500/30 group-hover:shadow-pink-500/60 group-hover:scale-105 transition-all duration-300">
-              <div className="w-full h-full bg-[#0a0c1a] rounded-full flex items-center justify-center overflow-hidden">
+            <div className="relative w-11 h-11 rounded-xl bg-gradient-to-tr from-[#FFB300] via-[#D4AF37] to-[#A124F6] p-[2px] shadow-lg shadow-purple-500/25 group-hover:shadow-pink-500/50 transition-all duration-300">
+              <div className="w-full h-full bg-[#080112] rounded-[9px] flex items-center justify-center overflow-hidden p-1">
                 <Image
-                  src="/logo.png"
+                  src="/tiamo-live-pro.png"
                   alt="Tiamo Live Pro Logo"
-                  width={48}
-                  height={48}
+                  width={36}
+                  height={36}
                   priority
                   unoptimized
-                  className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300"
+                  className="w-full h-full object-contain transform group-hover:scale-110 transition-transform duration-300"
                 />
               </div>
             </div>
             <div className="flex flex-col">
               <span className="font-extrabold text-xl tracking-tight text-white flex items-center gap-1.5">
-                <span className="text-[#FF2A85]">Tiamo</span>
-                <span className="text-[#FFD700]">Live</span>
-                <span className="px-1.5 py-0.5 rounded-md text-[10px] font-black tracking-wider bg-gradient-to-r from-[#FF007A] to-[#FF2A85] text-white shadow-sm shadow-pink-500/50">PRO</span>
-                <span className="inline-block w-2 h-2 rounded-full bg-[#FF2A85] animate-pulse" />
+                Tiamo<span className="text-[#D4AF37]">Live</span><span className="text-[#B66BFF]">Pro</span>
+                <span className="inline-block w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
               </span>
-              <span className="text-[10px] text-pink-200/70 tracking-widest uppercase font-semibold">
-                Live Streaming App
+              <span className="text-[10px] text-gray-400 tracking-widest uppercase font-medium">
+                Next-Gen Live
               </span>
             </div>
           </Link>

@@ -110,7 +110,7 @@ export default function FeaturesGrid() {
                   {/* Top Icon & Badge */}
                   <div className="flex items-center justify-between mb-6">
                     <div className={`w-12 h-12 rounded-2xl bg-gradient-to-br ${feature.color} p-[1px] shadow-lg shadow-[#D4AF37]/20 group-hover:shadow-[#D4AF37]/40 transition-all duration-300`}>
-                      <div className="w-full h-full bg-[#0f1126] rounded-[15px] flex items-center justify-center text-white">
+                      <div className="w-full h-full bg-[#0B0118] rounded-[15px] flex items-center justify-center text-white">
                         <Icon className="w-6 h-6 transform group-hover:scale-110 transition-transform duration-300" />
                       </div>
                     </div>

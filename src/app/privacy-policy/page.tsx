@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
           <h1 className="text-3xl sm:text-5xl font-black text-white">Privacy Policy for Tiamo Live Pro</h1>
           <div className="flex flex-wrap gap-4 text-xs text-gray-400">
             <p><span className="font-semibold text-gray-300">Effective Date:</span> July 23, 2026</p>
-            <p><span className="font-semibold text-gray-300">Last Updated:</span> July 23, 2026</p>
+            <p><span className="font-semibold text-gray-300">Last Updated:</span> December 6, 2026</p>
             <p><span className="font-semibold text-gray-300">Package:</span> <code className="bg-white/10 px-1.5 py-0.5 rounded text-pink-400">com.tiamolivepro.app</code></p>
           </div>
         </div>
@@ -159,12 +159,23 @@ export default function PrivacyPolicyPage() {
               </div>
 
               <div className="bg-white/5 p-5 rounded-2xl border border-white/5 space-y-2">
-                <h3 className="text-lg font-bold text-white">ZEGO Cloud (ZEGO Express Engine &amp; ZegoUIKit)</h3>
+                <h3 className="text-lg font-bold text-white">LiveKit (LiveKit Client SDK)</h3>
                 <p className="text-sm text-gray-300"><strong className="text-white">Services:</strong> Real-time Audio/Video SDK, Live Streaming Infrastructure.</p>
                 <p className="text-sm text-gray-300"><strong className="text-white">Purpose:</strong> Low-latency live video streaming, multi-mic audio room voice transmission.</p>
                 <p className="text-xs text-pink-400">
-                  <a href="https://www.zegocloud.com/privacy-policy" target="_blank" rel="noopener noreferrer" className="hover:underline">
-                    Read ZEGO Cloud Privacy Policy &rarr;
+                  <a href="https://livekit.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                    Read LiveKit Privacy Policy &rarr;
+                  </a>
+                </p>
+              </div>
+
+              <div className="bg-white/5 p-5 rounded-2xl border border-white/5 space-y-2">
+                <h3 className="text-lg font-bold text-white">DeepAR (DeepAR SDK)</h3>
+                <p className="text-sm text-gray-300"><strong className="text-white">Services:</strong> Camera face filters, beauty effects and AR stickers.</p>
+                <p className="text-sm text-gray-300"><strong className="text-white">Purpose:</strong> Applies face effects to the camera picture on your device during video lives. Face data is processed on the device to place effects and is not stored by Tiamo Live Pro.</p>
+                <p className="text-xs text-pink-400">
+                  <a href="https://www.deepar.ai/privacy" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                    Read DeepAR Privacy Policy &rarr;
                   </a>
                 </p>
               </div>
@@ -177,7 +188,7 @@ export default function PrivacyPolicyPage() {
             <p>We do not sell your personal data. We may share your information under the following limited circumstances:</p>
             <ul className="list-disc pl-5 space-y-2 text-gray-300">
               <li><strong className="text-white">Publicly Visible Data:</strong> Your display name, profile avatar, user ID, user level, VIP status, and public live room activities (e.g., public comments, gift logs, ranking leaderboards) are visible to other users in the App.</li>
-              <li><strong className="text-white">Third-Party Service Providers:</strong> With vetted providers (such as Firebase and ZEGO Cloud) who assist in app delivery, cloud storage, and video processing under strict confidentiality terms.</li>
+              <li><strong className="text-white">Third-Party Service Providers:</strong> With vetted providers (such as Firebase, LiveKit and DeepAR) who assist in app delivery, cloud storage, and video processing under strict confidentiality terms.</li>
               <li><strong className="text-white">Legal Compliance:</strong> If required by law, subpoena, court order, or government request, or to protect the safety, rights, or property of <strong className="text-white">Tiamo Live Pro</strong>, our users, or the public.</li>
             </ul>
           </section>
@@ -193,12 +204,8 @@ export default function PrivacyPolicyPage() {
               <h3 className="text-lg font-semibold text-white">How to Delete Your Account &amp; Data:</h3>
               <ol className="list-decimal pl-5 space-y-3 text-sm text-gray-200">
                 <li>
-                  <strong className="text-white">In-App Deletion Path:</strong><br />
-                  Go to <span className="bg-white/10 px-2 py-0.5 rounded text-pink-300">Settings &gt; Account &amp; Security &gt; Delete Account</span> inside the App and confirm your password/authentication.
-                </li>
-                <li>
                   <strong className="text-white">Email Request Path:</strong><br />
-                  If you cannot access your account, send an email request to our support team at{" "}
+                  Send an email request to our support team at{" "}
                   <a href="mailto:tiamolivepro@gmail.com" className="text-pink-400 font-mono underline">
                     tiamolivepro@gmail.com
                   </a>{" "}
@@ -220,14 +227,23 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-4 border-b border-white/5 pb-6">
             <h2 className="text-xl sm:text-2xl font-bold text-white">7. Children&apos;s Privacy</h2>
             <p>
-              <strong className="text-white">Tiamo Live Pro</strong> is strictly intended for users who are <strong className="text-white">at least 13 years of age</strong> (or 18+ depending on local jurisdiction for live streaming/purchases). We do not knowingly solicit or collect personal information from children under the age of 13.
+              <strong className="text-white">Tiamo Live Pro</strong> is strictly intended for users who are <strong className="text-white">at least 18 years of age</strong>. We do not knowingly solicit or collect personal information from anyone under the age of 18.
             </p>
             <p>
-              If we learn that we have collected personal data from a child under 13 without verified parental consent, we will take immediate steps to delete that information and terminate the account. If you believe a child under 13 has provided us with personal data, please contact us at{" "}
+              If we learn that we have collected personal data from anyone under 18, we will take immediate steps to delete that information and terminate the account. If you believe someone under 18 has provided us with personal data, please contact us at{" "}
               <a href="mailto:tiamolivepro@gmail.com" className="text-pink-400 font-mono underline">
                 tiamolivepro@gmail.com
               </a>.
             </p>
+            <div className="bg-red-500/10 border border-red-500/20 rounded-2xl p-5 space-y-2">
+              <p className="text-white font-semibold">Child Sexual Abuse and Exploitation (CSAE) is strictly prohibited</p>
+              <p>
+                <strong className="text-white">Tiamo Live Pro</strong> (developer: <strong className="text-white">Tiamo Live Pro Team</strong>) has zero tolerance for Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM). We remove such content, permanently ban the accounts involved, and report them to NCMEC and the relevant law enforcement authorities. Read our full{" "}
+                <a href="/child-safety-standards" className="text-pink-400 underline">
+                  Child Safety Standards
+                </a>.
+              </p>
+            </div>
           </section>
 
           {/* Section 8 */}
@@ -276,7 +292,7 @@ export default function PrivacyPolicyPage() {
                   tiamolivepro@gmail.com
                 </a>
               </p>
-              <p className="text-sm"><strong className="text-white">In-App Support:</strong> Settings &gt; Feedback &amp; Help</p>
+              <p className="text-sm"><strong className="text-white">In-App Support:</strong> Profile &gt; Support</p>
             </div>
           </section>
         </div>

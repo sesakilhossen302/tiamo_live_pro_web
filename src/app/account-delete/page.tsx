@@ -28,25 +28,10 @@ export default function AccountDeletePage() {
             </p>
           </div>
 
-          {/* Method 1 */}
-          <section className="space-y-4 border-b border-white/5 pb-6">
-            <h2 className="text-xl sm:text-2xl font-bold text-white">Method 1: Delete Account Inside the Mobile App (Recommended)</h2>
-            <p>You can delete your account directly inside the <strong className="text-white">Tiamo Live Pro</strong> app by following these steps:</p>
-            <ol className="list-decimal pl-5 space-y-2.5 text-gray-300">
-              <li>Open the <strong className="text-white">Tiamo Live Pro</strong> app on your mobile device.</li>
-              <li>Go to your <strong className="text-white">Profile</strong> tab (bottom right icon).</li>
-              <li>Tap the <strong className="text-white">Settings</strong> gear icon in the top right corner.</li>
-              <li>Select <strong className="text-white">Account &amp; Security</strong>.</li>
-              <li>Tap <strong className="text-pink-400">Delete Account</strong> at the bottom of the screen.</li>
-              <li>Read the deletion warning notice carefully.</li>
-              <li>Confirm your password or authentication method and tap <strong className="text-red-400">Permanently Delete Account</strong>.</li>
-            </ol>
-          </section>
-
           {/* Method 2 */}
           <section className="space-y-4 border-b border-white/5 pb-6">
-            <h2 className="text-xl sm:text-2xl font-bold text-white">Method 2: Request Account Deletion via Web or Email</h2>
-            <p>If you have uninstalled the app or lost access to your device, you can submit an account deletion request via email:</p>
+            <h2 className="text-xl sm:text-2xl font-bold text-white">How to Request Account Deletion</h2>
+            <p>You can request deletion of your account at any time, even if you have uninstalled the app or lost access to your device. Send us an email request:</p>
             
             <div className="bg-white/5 p-5 rounded-2xl border border-white/10 space-y-3">
               <ol className="list-decimal pl-5 space-y-2.5 text-sm text-gray-200">
@@ -70,7 +55,7 @@ export default function AccountDeletePage() {
                 </li>
               </ol>
               <p className="text-xs text-gray-400 italic pt-2">
-                Our support team will verify your identity and process your deletion request within 5 to 7 business days.
+                Our support team will verify your identity and process your deletion request within 7 days.
               </p>
             </div>
           </section>

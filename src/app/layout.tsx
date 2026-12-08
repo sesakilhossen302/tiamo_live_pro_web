@@ -21,7 +21,6 @@ export const metadata: Metadata = {
     "Experience the next generation live streaming platform with HD video, interactive live rooms, virtual gifts, and instant creator monetization.",
   keywords: [
     "Tiamo Live Pro",
-    "Tiamo Live Pro App",
     "Live Streaming App",
     "Virtual Gifts",
     "Creator Earnings",
@@ -29,16 +28,16 @@ export const metadata: Metadata = {
     "HD Broadcast",
   ],
   authors: [{ name: "Tiamo Live Pro Team" }],
-  metadataBase: new URL("https://tiamolivepro.app"),
+  metadataBase: new URL("https://tiamo-live-pro-website.vercel.app"),
   openGraph: {
     title: "Tiamo Live Pro - Go Live. Connect. Earn.",
     description:
       "Join 100K+ broadcasers on Tiamo Live Pro. Stream in 1080p, chat in real-time, send 3D gifts, and monetize your content.",
-    url: "https://tiamolivepro.app",
+    url: "https://tiamo-live-pro-website.vercel.app",
     siteName: "Tiamo Live Pro",
     images: [
       {
-        url: "/logo.png",
+        url: "/screenshots/3.png",
         width: 1200,
         height: 630,
         alt: "Tiamo Live Pro Platform Preview",
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
     title: "Tiamo Live Pro - Go Live. Connect. Earn.",
     description:
       "Experience the next-gen live streaming mobile app with virtual gifts and instant payouts.",
-    images: ["/logo.png"],
+    images: ["/screenshots/3.png"],
     creator: "@tiamolivepro",
   },
   robots: {
@@ -60,9 +59,9 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    icon: "/tiamo-live-pro.png?v=2",
+    shortcut: "/tiamo-live-pro.png?v=2",
+    apple: "/tiamo-live-pro.png?v=2",
   },
 };
 
@@ -77,7 +76,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      <body className="antialiased bg-[#0f1126] text-white selection:bg-[#D4AF37] selection:text-white">
+      <body className="antialiased bg-[#0B0118] text-white selection:bg-[#D4AF37] selection:text-white">
 
         <Navbar />
         <main className="relative z-10 min-h-screen">{children}</main>

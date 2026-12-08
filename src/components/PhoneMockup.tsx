@@ -11,7 +11,7 @@ const mockScreenshots = [
   },
   {
     src: "/assets/Feed Screen.png",
-    name: "Interactive Community Feed",
+    name: "VIP Packages & Levels",
   }
 ];
 
@@ -31,7 +31,7 @@ export default function PhoneMockup() {
       <div className="absolute inset-0 rounded-[55px] bg-gradient-to-b from-[#D4AF37] via-[#B5952F] to-[#8A7322] blur-[50px] opacity-45 scale-105 animate-pulse-glow pointer-events-none" />
 
       {/* Outer Smartphone Frame */}
-      <div className="relative w-full h-full rounded-[46px] bg-gradient-to-b from-[#3D1E2E] via-[#2C2513] to-[#0f1126] p-[8px] sm:p-[10px] shadow-2xl shadow-black/90 border border-white/20">
+      <div className="relative w-full h-full rounded-[46px] bg-gradient-to-b from-[#3D1E2E] via-[#2C2513] to-[#0B0118] p-[8px] sm:p-[10px] shadow-2xl shadow-black/90 border border-white/20">
         
         {/* Inner Bevel Screen Container */}
         <div className="relative w-full h-full rounded-[38px] bg-[#1a0c16] overflow-hidden border border-white/10 flex flex-col">

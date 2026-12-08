@@ -78,10 +78,9 @@ export default function DataDeletionPolicyPage() {
           <section className="space-y-4 border-b border-white/5 pb-6">
             <h2 className="text-xl sm:text-2xl font-bold text-white">5. How to Initiate Data Deletion</h2>
             <p>
-              Users can request data deletion through two methods detailed in our <a href="/account-delete" className="text-pink-400 underline hover:text-pink-300">Account Deletion Guide</a>:
+              Users can request data deletion by email, as detailed in our <a href="/account-delete" className="text-pink-400 underline hover:text-pink-300">Account Deletion Guide</a>:
             </p>
             <ul className="list-disc pl-5 space-y-2 text-gray-300">
-              <li><strong className="text-white">In-App:</strong> Profile &gt; Settings &gt; Account &amp; Security &gt; Delete Account.</li>
               <li><strong className="text-white">Email Request:</strong> Send an email to <a href="mailto:tiamolivepro@gmail.com" className="text-pink-400 font-mono underline">tiamolivepro@gmail.com</a> with subject <code className="bg-white/10 px-1.5 py-0.5 rounded text-pink-300">&quot;Data Deletion Request&quot;</code>.</li>
             </ul>
           </section>

@@ -34,7 +34,7 @@ export default function AboutSection() {
             className="p-8 sm:p-10 rounded-3xl glass-panel-glow border border-[#D4AF37]/40 space-y-6 relative overflow-hidden group"
           >
             <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#D4AF37] to-[#B5952F] p-[1px] shadow-lg shadow-[#D4AF37]/30">
-              <div className="w-full h-full bg-[#0f1126] rounded-[15px] flex items-center justify-center text-white">
+              <div className="w-full h-full bg-[#0B0118] rounded-[15px] flex items-center justify-center text-white">
                 <Target className="w-7 h-7 text-[#D4AF37]" />
               </div>
             </div>
@@ -70,7 +70,7 @@ export default function AboutSection() {
             className="p-8 sm:p-10 rounded-3xl glass-panel border border-white/15 space-y-6 relative overflow-hidden group"
           >
             <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-[#B5952F] to-[#8A7322] p-[1px] shadow-lg shadow-[#B5952F]/30">
-              <div className="w-full h-full bg-[#0f1126] rounded-[15px] flex items-center justify-center text-white">
+              <div className="w-full h-full bg-[#0B0118] rounded-[15px] flex items-center justify-center text-white">
                 <Eye className="w-7 h-7 text-pink-300" />
               </div>
             </div>

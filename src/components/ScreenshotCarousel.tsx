@@ -14,13 +14,13 @@ const screenshots = [
   {
     id: 2,
     src: "/assets/Feed Screen.png",
-    title: "Interactive Community Feed",
-    category: "Social Feed",
+    title: "VIP Packages & Levels",
+    category: "Rewards",
   },
   {
     id: 3,
     src: "/screenshots/2.png",
-    title: "Live Rooms & Multi-Mic Seats",
+    title: "Audio Party Rooms & Multi-Seat Mics",
     category: "Interactive Rooms",
   },
 ];
@@ -86,11 +86,11 @@ export default function ScreenshotCarousel() {
                 <img
                   src={screenshots[currentIndex].src}
                   alt={screenshots[currentIndex].title}
-                  className="w-full h-full object-contain bg-[#0f1126]"
+                  className="w-full h-full object-contain bg-[#0B0118]"
                 />
 
                 {/* Gradient Overlays */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0f1126]/90 via-transparent to-black/30 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B0118]/90 via-transparent to-black/30 pointer-events-none" />
 
                 {/* Slide Caption Box */}
                 <div className="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 sm:right-8 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 z-10">

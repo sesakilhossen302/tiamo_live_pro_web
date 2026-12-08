@@ -15,7 +15,7 @@ const config: Config = {
           "gold-deep": "#8A7322",
           "gold-dark": "#5E4D17",
           "gold-darkest": "#2C2513",
-          black: "#0f1126",
+          black: "#0B0118",
           "gold-light": "#FDF6E3",
         },
       },

@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Sparkles, Clock, MapPin } from "lucide-react";
+import { Mail, Sparkles, MapPin, Clock } from "lucide-react";
 
 export default function ContactSection() {
   return (
@@ -50,7 +50,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <p className="text-xs text-gray-400 font-medium">Response Time</p>
-                  <p className="text-base font-bold text-white">Under 15 Minutes</p>
+                  <p className="text-base font-bold text-white">Within 24 hours</p>
                 </div>
               </div>
 
@@ -59,8 +59,8 @@ export default function ContactSection() {
                   <MapPin className="w-6 h-6" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-400 font-medium">Global Support</p>
-                  <p className="text-base font-bold text-white">24/7 Digital Operations</p>
+                  <p className="text-xs text-gray-400 font-medium">Developer</p>
+                  <p className="text-base font-bold text-white">Tiamo Live Pro Team</p>
                 </div>
               </div>
             </div>

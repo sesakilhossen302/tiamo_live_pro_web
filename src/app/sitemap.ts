@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://tiamolivepro.app";
+  const baseUrl = "https://tiamo-live-pro-website.vercel.app";
   const routes = [
     "",
     "/about",
@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms-and-conditions",
     "/cookie-policy",
     "/community-guidelines",
+    "/child-safety-standards",
     "/contact",
   ];
 

@@ -11,7 +11,7 @@ export default function DownloadSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main CTA Card */}
-        <div className="relative rounded-[40px] bg-gradient-to-r from-[#3D1E2E] via-[#2C2513] to-[#0f1126] p-8 sm:p-14 lg:p-20 border border-[#D4AF37]/40 shadow-2xl shadow-[#D4AF37]/20 overflow-hidden">
+        <div className="relative rounded-[40px] bg-gradient-to-r from-[#3D1E2E] via-[#2C2513] to-[#0B0118] p-8 sm:p-14 lg:p-20 border border-[#D4AF37]/40 shadow-2xl shadow-[#D4AF37]/20 overflow-hidden">
           
           {/* Animated Background Orbs inside Card */}
           <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#D4AF37]/30 blur-[100px] pointer-events-none" />
@@ -54,9 +54,11 @@ export default function DownloadSection() {
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
                 {/* Google Play Button */}
                 <a
-                  href="https://play.google.com/store/apps/details?id=com.tiamolivepro.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="#download-google-play"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    alert("Tiamo Live Pro Android App download starting! (Placeholder link)");
+                  }}
                   className="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white flex items-center justify-center gap-3 transition-all duration-300 shadow-lg group"
                 >
                   <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#D4AF37] to-[#B5952F] flex items-center justify-center font-bold text-white text-sm">
@@ -73,7 +75,7 @@ export default function DownloadSection() {
                   href="#download-apk"
                   onClick={(e) => {
                     e.preventDefault();
-                    alert("Tiamo Live Pro Direct APK (com.tiamolivepro.app) download initiated!");
+                    alert("Tiamo Live Pro Direct APK v2.4.0 download initiated! (Placeholder link)");
                   }}
                   className="w-full sm:w-auto px-7 py-4 rounded-2xl btn-gradient text-white flex items-center justify-center gap-3 transition-all duration-300 shadow-xl group"
                 >

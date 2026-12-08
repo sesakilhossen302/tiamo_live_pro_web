@@ -48,7 +48,7 @@ function StatCounter({ icon: Icon, targetNumber, suffix, label, sublabel, delay 
       className="relative p-8 rounded-3xl glass-panel-glow border border-[#D4AF37]/30 text-center group hover:scale-[1.03] transition-transform duration-300"
     >
       <div className="w-14 h-14 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-[#D4AF37] to-[#8A7322] p-[1px] shadow-lg shadow-[#D4AF37]/30 group-hover:shadow-[#D4AF37]/60 transition-all">
-        <div className="w-full h-full bg-[#0f1126] rounded-[15px] flex items-center justify-center text-white">
+        <div className="w-full h-full bg-[#0B0118] rounded-[15px] flex items-center justify-center text-white">
           <Icon className="w-7 h-7 text-[#D4AF37] group-hover:scale-110 transition-transform" />
         </div>
       </div>

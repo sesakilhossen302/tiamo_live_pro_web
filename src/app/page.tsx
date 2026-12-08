@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import FeaturesGrid from "@/components/FeaturesGrid";
+import ScreenshotCarousel from "@/components/ScreenshotCarousel";
 import StatsSection from "@/components/StatsSection";
 import DownloadSection from "@/components/DownloadSection";
 import AboutSection from "@/components/AboutSection";
@@ -12,6 +13,7 @@ export default function HomePage() {
     <>
       <Hero />
       <FeaturesGrid />
+      <ScreenshotCarousel />
       <StatsSection />
       <AboutSection />
       <FAQSection />
